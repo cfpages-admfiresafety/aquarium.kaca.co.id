@@ -1,0 +1,58 @@
+{
+  "site": "https://aquarium.kaca.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/aquarium-indoor/",
+      "score": 90
+    },
+    {
+      "url": "/aquarium-outdoor/",
+      "score": 90
+    },
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/category/aquarium/",
+      "score": 85
+    },
+    {
+      "url": "/category/tips/",
+      "score": 85
+    },
+    {
+      "url": "/desain/bulat/",
+      "score": 90
+    },
+    {
+      "url": "/desain/cembung/",
+      "score": 90
+    },
+    {
+      "url": "/desain/cermin/",
+      "score": 90
+    },
+    {
+      "url": "/desain/",
+      "score": 90
+    },
+    {
+      "url": "/desain/kaca-custom/",
+      "score": 90
+    },
+    {
+      "url": "/desain/lengkung/",
+      "score": 90
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 90
+    }
+  ]
+}
