@@ -4,55 +4,59 @@
   "urls": [
     {
       "url": "/aquarium-indoor/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/aquarium-outdoor/",
-      "score": 90
+      "score": 94
+    },
+    {
+      "url": "/author/demo/",
+      "score": 94
     },
     {
       "url": "/berita/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/aquarium/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/category/tips/",
-      "score": 85
+      "score": 94
     },
     {
       "url": "/desain/bulat/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/desain/cembung/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/desain/cermin/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/desain/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/desain/kaca-custom/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/desain/lengkung/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/kontak-kami/",
-      "score": 90
+      "score": 94
     },
     {
       "url": "/tentang-kami/",
-      "score": 90
+      "score": 94
     }
   ]
 }

@@ -4,411 +4,341 @@
   "items": [
     {
       "url": "/aquarium-custom-bandung-barat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-bandung",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-banjar",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-bekasi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-bogor",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-ciamis",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-cianjur",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-cilegon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-cimahi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-cirebon",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-depok",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-garut",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-indramayu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-jakarta-barat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-jakarta-pusat",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-jakarta-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-jakarta-timur",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-jakarta-utara",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-karawang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-kepulauan-seribu",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-kuningan",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-lebak",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-majalengka",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-pandeglang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-pangandaran",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-purwakarta",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-serang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-subang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-sukabumi",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-sumedang",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/aquarium-custom-tangerang-selatan",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-tangerang",
-      "score": 71,
+      "score": 74,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
         "click_depth",
-        "title",
-        "images_alt"
+        "title"
       ]
     },
     {
       "url": "/aquarium-custom-tasikmalaya",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
-      ]
-    },
-    {
-      "url": "/author/demo/",
-      "score": 63,
-      "verdict": "NOT-INDEXABLE",
-      "failing": [
-        "robots_meta",
-        "canonical",
-        "sitemap",
-        "title",
-        "meta_description",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
@@ -422,158 +352,132 @@
     },
     {
       "url": "/kaca-aquarium-baret",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-berembun",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-berjamur",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-berkerak",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-berlumut",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-bocor",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-buram",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-cepat-kotor",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-kusam",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-lecet",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-menguning",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-retak",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
       "url": "/kaca-aquarium-tergores",
-      "score": 71,
+      "score": 78,
       "verdict": "FIX-FIRST",
       "failing": [
         "sitemap",
         "indegree",
-        "click_depth",
-        "title",
-        "images_alt"
+        "click_depth"
       ]
     },
     {
